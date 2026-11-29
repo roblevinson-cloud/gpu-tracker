@@ -1,5 +1,5 @@
 # Token Price Tracker — Summary
-_Last updated: 2026-11-29 07:22 UTC · latest snapshot: 2026-11-29 07:22:31 · 424 snapshots since 2026-07-21_
+_Last updated: 2026-11-29 20:29 UTC · latest snapshot: 2026-11-29 20:29:14 · 425 snapshots since 2026-07-21_
 
 ## Latest market cost per model (cheapest-3 avg, blended 3:1)
 
@@ -8,7 +8,7 @@ _Last updated: 2026-11-29 07:22 UTC · latest snapshot: 2026-11-29 07:22:31 · 4
 | anthropic/claude-fable-5 | closed | $20.00 | Claude Platform on AWS ($20.00) | 4 |
 | anthropic/claude-opus-4.8 | closed | $10.00 | Claude Platform on AWS ($10.00) | 6 |
 | anthropic/claude-sonnet-4.6 | closed | $6.00 | Claude Platform on AWS ($6.00) | 5 |
-| deepseek/deepseek-v4-flash | open | $0.05 | Baidu ($0.03) | 14 |
+| deepseek/deepseek-v4-flash | open | $0.05 | Baidu ($0.02) | 14 |
 | deepseek/deepseek-v4-pro | open | $0.52 | Baidu ($0.26) | 12 |
 | minimax/minimax-m3 | open | $0.43 | DeepInfra ($0.39) | 6 |
 | moonshotai/kimi-k2.5 | open | $1.10 | SiliconFlow ($1.00) | 2 |
