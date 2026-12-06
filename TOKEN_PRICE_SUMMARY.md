@@ -1,5 +1,5 @@
 # Token Price Tracker — Summary
-_Last updated: 2026-12-06 07:27 UTC · latest snapshot: 2026-12-06 07:27:54 · 434 snapshots since 2026-07-21_
+_Last updated: 2026-12-06 20:28 UTC · latest snapshot: 2026-12-06 20:28:32 · 435 snapshots since 2026-07-21_
 
 ## Latest market cost per model (cheapest-3 avg, blended 3:1)
 
@@ -8,7 +8,7 @@ _Last updated: 2026-12-06 07:27 UTC · latest snapshot: 2026-12-06 07:27:54 · 4
 | anthropic/claude-fable-5 | closed | $20.00 | Claude Platform on AWS ($20.00) | 4 |
 | anthropic/claude-opus-4.8 | closed | $10.00 | Claude Platform on AWS ($10.00) | 5 |
 | anthropic/claude-sonnet-4.6 | closed | $6.00 | Claude Platform on AWS ($6.00) | 5 |
-| deepseek/deepseek-v4-flash | open | $0.06 | Baidu ($0.04) | 12 |
+| deepseek/deepseek-v4-flash | open | $0.05 | Baidu ($0.03) | 12 |
 | deepseek/deepseek-v4-pro | open | $0.82 | Baidu ($0.31) | 10 |
 | minimax/minimax-m3 | open | $0.43 | DeepInfra ($0.39) | 7 |
 | moonshotai/kimi-k2.5 | open | $1.10 | SiliconFlow ($1.00) | 2 |
@@ -16,7 +16,7 @@ _Last updated: 2026-12-06 07:27 UTC · latest snapshot: 2026-12-06 07:27:54 · 4
 | moonshotai/kimi-k3 | open | $3.18 | Wafer ($2.61) | 29 |
 | openai/gpt-5.5 | closed | $9.38 | OpenAI ($5.62) | 4 |
 | openai/gpt-5.6-sol | closed | $9.38 | OpenAI ($5.62) | 5 |
-| z-ai/glm-5.2 | open | $0.46 | Baidu ($0.29) | 26 |
+| z-ai/glm-5.2 | open | $0.40 | Baidu ($0.29) | 26 |
 
 **Closed/open price multiple right now: 6.0x** (closed median $10.00 vs open $1.67)
 
