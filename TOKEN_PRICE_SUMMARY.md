@@ -1,5 +1,5 @@
 # Token Price Tracker — Summary
-_Last updated: 2026-12-08 01:57 UTC · latest snapshot: 2026-12-08 01:57:42 · 437 snapshots since 2026-07-21_
+_Last updated: 2026-12-08 18:19 UTC · latest snapshot: 2026-12-08 18:19:15 · 438 snapshots since 2026-07-21_
 
 ## Latest market cost per model (cheapest-3 avg, blended 3:1)
 
@@ -8,26 +8,26 @@ _Last updated: 2026-12-08 01:57 UTC · latest snapshot: 2026-12-08 01:57:42 · 4
 | anthropic/claude-fable-5 | closed | $20.00 | Claude Platform on AWS ($20.00) | 4 |
 | anthropic/claude-opus-4.8 | closed | $10.00 | Claude Platform on AWS ($10.00) | 5 |
 | anthropic/claude-sonnet-4.6 | closed | $6.00 | Claude Platform on AWS ($6.00) | 5 |
-| deepseek/deepseek-v4-flash | open | $0.09 | Cohere ($0.09) | 12 |
-| deepseek/deepseek-v4-pro | open | $1.15 | Relace ($1.04) | 9 |
+| deepseek/deepseek-v4-flash | open | $0.09 | Baidu ($0.09) | 11 |
+| deepseek/deepseek-v4-pro | open | $0.94 | Relace ($0.93) | 10 |
 | minimax/minimax-m3 | open | $0.43 | DeepInfra ($0.39) | 6 |
 | moonshotai/kimi-k2.5 | open | $1.10 | SiliconFlow ($1.00) | 2 |
 | moonshotai/kimi-k2.6 | open | $1.05 | Chutes ($0.97) | 11 |
-| moonshotai/kimi-k3 | open | $3.18 | Wafer ($2.61) | 29 |
+| moonshotai/kimi-k3 | open | $2.93 | Wafer ($2.61) | 29 |
 | openai/gpt-5.5 | closed | $9.38 | OpenAI ($5.62) | 4 |
 | openai/gpt-5.6-sol | closed | $9.38 | OpenAI ($5.62) | 5 |
-| z-ai/glm-5.2 | open | $0.74 | Relace ($0.66) | 26 |
+| z-ai/glm-5.2 | open | $0.55 | Baidu ($0.29) | 25 |
 
-**Closed/open price multiple right now: 5.2x** (closed median $10.00 vs open $1.91)
+**Closed/open price multiple right now: 5.7x** (closed median $10.00 vs open $1.75)
 
 ## Regional comparison (open models, same model+quant only)
 
 | Region | Offers | Rel. price (1.0=parity) | Median $/M |
 |---|---|---|---|
 | DECENTRALIZED | 2 | 0.80 | $2.37 |
-| UNKNOWN | 30 | 0.90 | $2.15 |
-| CN | 12 | 1.00 | $1.75 |
-| US | 34 | 1.02 | $2.15 |
+| UNKNOWN | 30 | 0.86 | $2.15 |
+| CN | 12 | 1.08 | $1.75 |
+| US | 33 | 1.09 | $2.15 |
 | EU | 2 | 1.37 | $4.08 |
 
 _Caveat: this measures offer **price**, not underlying cost; regional gaps can reflect margin strategy, subsidies, or capacity, not just electricity and hardware costs._
