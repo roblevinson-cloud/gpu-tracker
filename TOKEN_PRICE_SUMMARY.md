@@ -1,5 +1,5 @@
 # Token Price Tracker — Summary
-_Last updated: 2026-12-13 21:29 UTC · latest snapshot: 2026-12-13 21:29:10 · 445 snapshots since 2026-07-21_
+_Last updated: 2026-12-14 13:59 UTC · latest snapshot: 2026-12-14 13:59:07 · 446 snapshots since 2026-07-21_
 
 ## Latest market cost per model (cheapest-3 avg, blended 3:1)
 
@@ -8,25 +8,25 @@ _Last updated: 2026-12-13 21:29 UTC · latest snapshot: 2026-12-13 21:29:10 · 4
 | anthropic/claude-fable-5 | closed | $20.00 | Claude Platform on AWS ($20.00) | 4 |
 | anthropic/claude-opus-4.8 | closed | $10.00 | Claude Platform on AWS ($10.00) | 5 |
 | anthropic/claude-sonnet-4.6 | closed | $6.00 | Claude Platform on AWS ($6.00) | 5 |
-| deepseek/deepseek-v4-flash | open | $0.05 | Baidu ($0.03) | 10 |
-| deepseek/deepseek-v4-pro | open | $0.52 | Baidu ($0.26) | 10 |
+| deepseek/deepseek-v4-flash | open | $0.09 | Cohere ($0.09) | 9 |
+| deepseek/deepseek-v4-pro | open | $0.99 | Relace ($0.98) | 10 |
 | minimax/minimax-m3 | open | $0.43 | DeepInfra ($0.39) | 6 |
 | moonshotai/kimi-k2.5 | open | $1.10 | SiliconFlow ($1.00) | 2 |
 | moonshotai/kimi-k2.6 | open | $1.17 | DigitalOcean ($1.03) | 10 |
 | moonshotai/kimi-k3 | open | $2.27 | Relace ($1.21) | 29 |
 | openai/gpt-5.5 | closed | $9.38 | OpenAI ($5.62) | 4 |
 | openai/gpt-5.6-sol | closed | $9.38 | OpenAI ($5.62) | 5 |
-| z-ai/glm-5.2 | open | $0.71 | Relace ($0.66) | 24 |
+| z-ai/glm-5.2 | open | $0.74 | Relace ($0.66) | 24 |
 
-**Closed/open price multiple right now: 5.8x** (closed median $10.00 vs open $1.72)
+**Closed/open price multiple right now: 5.7x** (closed median $10.00 vs open $1.75)
 
 ## Regional comparison (open models, same model+quant only)
 
 | Region | Offers | Rel. price (1.0=parity) | Median $/M |
 |---|---|---|---|
-| UNKNOWN | 29 | 0.82 | $1.80 |
+| UNKNOWN | 29 | 0.86 | $2.14 |
 | DECENTRALIZED | 1 | 0.91 | $3.76 |
-| US | 32 | 1.07 | $2.15 |
+| US | 32 | 1.03 | $2.15 |
 | CN | 12 | 1.08 | $1.75 |
 | EU | 2 | 1.33 | $4.08 |
 
