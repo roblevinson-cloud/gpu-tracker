@@ -1,5 +1,5 @@
 # Token Price Tracker — Summary
-_Last updated: 2026-12-19 12:00 UTC · latest snapshot: 2026-12-19 11:59:56 · 457 snapshots since 2026-07-21_
+_Last updated: 2026-12-19 17:00 UTC · latest snapshot: 2026-12-19 17:00:36 · 458 snapshots since 2026-07-21_
 
 ## Latest market cost per model (cheapest-3 avg, blended 3:1)
 
