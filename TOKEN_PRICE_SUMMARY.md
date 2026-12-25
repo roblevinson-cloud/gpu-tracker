@@ -1,5 +1,5 @@
 # Token Price Tracker — Summary
-_Last updated: 2026-12-25 13:42 UTC · latest snapshot: 2026-12-25 13:42:27 · 476 snapshots since 2026-07-21_
+_Last updated: 2026-12-25 22:51 UTC · latest snapshot: 2026-12-25 22:51:23 · 477 snapshots since 2026-07-21_
 
 ## Latest market cost per model (cheapest-3 avg, blended 3:1)
 
@@ -16,7 +16,7 @@ _Last updated: 2026-12-25 13:42 UTC · latest snapshot: 2026-12-25 13:42:27 · 4
 | moonshotai/kimi-k3 | open | $3.22 | Wafer ($2.89) | 29 |
 | openai/gpt-5.5 | closed | $9.38 | OpenAI ($5.62) | 4 |
 | openai/gpt-5.6-sol | closed | $9.38 | OpenAI ($5.62) | 5 |
-| z-ai/glm-5.2 | open | $0.84 | DeepInfra ($0.70) | 22 |
+| z-ai/glm-5.2 | open | $0.81 | DeepInfra ($0.70) | 22 |
 
 **Closed/open price multiple right now: 5.1x** (closed median $10.00 vs open $1.95)
 
