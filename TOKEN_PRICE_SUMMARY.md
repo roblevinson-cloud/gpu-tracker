@@ -1,5 +1,5 @@
 # Token Price Tracker — Summary
-_Last updated: 2026-12-25 05:56 UTC · latest snapshot: 2026-12-25 05:56:54 · 475 snapshots since 2026-07-21_
+_Last updated: 2026-12-25 13:42 UTC · latest snapshot: 2026-12-25 13:42:27 · 476 snapshots since 2026-07-21_
 
 ## Latest market cost per model (cheapest-3 avg, blended 3:1)
 
@@ -26,7 +26,7 @@ _Last updated: 2026-12-25 05:56 UTC · latest snapshot: 2026-12-25 05:56:54 · 4
 |---|---|---|---|
 | UNKNOWN | 26 | 0.90 | $2.52 |
 | CN | 12 | 1.00 | $1.75 |
-| US | 34 | 1.03 | $2.15 |
+| US | 35 | 1.04 | $2.15 |
 | DECENTRALIZED | 1 | 1.04 | $4.72 |
 
 _Caveat: this measures offer **price**, not underlying cost; regional gaps can reflect margin strategy, subsidies, or capacity, not just electricity and hardware costs._
