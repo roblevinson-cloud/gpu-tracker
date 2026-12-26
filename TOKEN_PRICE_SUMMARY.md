@@ -1,5 +1,5 @@
 # Token Price Tracker — Summary
-_Last updated: 2026-12-26 12:58 UTC · latest snapshot: 2026-12-26 12:58:17 · 479 snapshots since 2026-07-21_
+_Last updated: 2026-12-26 21:47 UTC · latest snapshot: 2026-12-26 21:46:55 · 480 snapshots since 2026-07-21_
 
 ## Latest market cost per model (cheapest-3 avg, blended 3:1)
 
@@ -13,21 +13,20 @@ _Last updated: 2026-12-26 12:58 UTC · latest snapshot: 2026-12-26 12:58:17 · 4
 | minimax/minimax-m3 | open | $0.43 | DeepInfra ($0.39) | 6 |
 | moonshotai/kimi-k2.5 | open | $1.13 | SiliconFlow ($1.00) | 3 |
 | moonshotai/kimi-k2.6 | open | $1.15 | DigitalOcean ($1.03) | 11 |
-| moonshotai/kimi-k3 | open | $3.22 | Wafer ($2.89) | 29 |
+| moonshotai/kimi-k3 | open | $3.22 | Wafer ($2.89) | 28 |
 | openai/gpt-5.5 | closed | $9.38 | OpenAI ($5.62) | 4 |
 | openai/gpt-5.6-sol | closed | $9.38 | OpenAI ($5.62) | 5 |
 | z-ai/glm-5.2 | open | $0.81 | DeepInfra ($0.70) | 22 |
 
-**Closed/open price multiple right now: 5.1x** (closed median $10.00 vs open $1.95)
+**Closed/open price multiple right now: 5.4x** (closed median $10.00 vs open $1.86)
 
 ## Regional comparison (open models, same model+quant only)
 
 | Region | Offers | Rel. price (1.0=parity) | Median $/M |
 |---|---|---|---|
-| UNKNOWN | 26 | 0.90 | $2.52 |
+| UNKNOWN | 26 | 0.95 | $2.52 |
 | CN | 12 | 1.00 | $1.75 |
 | US | 35 | 1.04 | $2.15 |
-| DECENTRALIZED | 1 | 1.04 | $4.72 |
 
 _Caveat: this measures offer **price**, not underlying cost; regional gaps can reflect margin strategy, subsidies, or capacity, not just electricity and hardware costs._
 
