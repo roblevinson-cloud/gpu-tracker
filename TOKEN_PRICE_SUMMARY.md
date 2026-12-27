@@ -1,5 +1,5 @@
 # Token Price Tracker — Summary
-_Last updated: 2026-12-27 13:12 UTC · latest snapshot: 2026-12-27 13:11:57 · 482 snapshots since 2026-07-21_
+_Last updated: 2026-12-27 22:14 UTC · latest snapshot: 2026-12-27 22:14:41 · 483 snapshots since 2026-07-21_
 
 ## Latest market cost per model (cheapest-3 avg, blended 3:1)
 
@@ -13,7 +13,7 @@ _Last updated: 2026-12-27 13:12 UTC · latest snapshot: 2026-12-27 13:11:57 · 4
 | minimax/minimax-m3 | open | $0.43 | DeepInfra ($0.39) | 6 |
 | moonshotai/kimi-k2.5 | open | $1.13 | SiliconFlow ($1.00) | 3 |
 | moonshotai/kimi-k2.6 | open | $1.15 | DigitalOcean ($1.03) | 11 |
-| moonshotai/kimi-k3 | open | $3.22 | Wafer ($2.89) | 28 |
+| moonshotai/kimi-k3 | open | $3.24 | Wafer ($2.96) | 28 |
 | openai/gpt-5.5 | closed | $9.38 | OpenAI ($5.62) | 4 |
 | openai/gpt-5.6-sol | closed | $9.38 | OpenAI ($5.62) | 5 |
 | z-ai/glm-5.2 | open | $0.81 | DeepInfra ($0.70) | 22 |
