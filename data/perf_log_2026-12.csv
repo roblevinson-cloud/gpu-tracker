@@ -795003,3 +795003,222 @@ timestamp_utc,model,provider,throughput_tps,latency_s
 2026-12-27 15:40:44,anthropic/claude-opus-5.5-20260921,Claude Platform on AWS,85.0,3.032
 2026-12-27 15:40:44,anthropic/claude-opus-5.5-20260921,Anthropic,88.0,2.26
 2026-12-27 15:40:44,anthropic/claude-opus-5.5-20260921,Anthropic,206.0,1.12
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,PrimaLabs,130.0,0.68
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Morph,176.0,0.562
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,ModelRun,98.0,0.931
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,DekaLLM,116.0,0.626
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Wafer,103.0,0.2
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Fireworks,68.0,1.249
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Doubleword,178.0,0.52
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Doubleword,178.0,0.495
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Pearl Research,149.0,0.936
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Pareto Inference,86.0,1.054
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Particle AI,163.0,0.283
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Together,152.0,0.564
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Hyperbolic,114.0,0.444
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Wafer,91.0,0.211
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,SiliconFlow,153.0,0.691
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,StreamLake,79.0,2.091
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Fireworks,171.0,0.709
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,StepFun,184.0,0.949
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Parasail,158.0,0.709
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Krea,166.0,0.501
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Fireworks,66.0,1.623
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Nex AGI,160.0,1.053
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Sail Research,165.0,0.591
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Sail Research,169.0,0.617
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Alchemy,223.0,0.32
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Anyscale,138.0,0.918
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Fireworks,176.0,0.404
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,DeepInfra,135.0,0.422
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Cohere,169.0,0.418
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Reka,177.0,0.298
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Makora,123.0,0.209
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Tenstorrent,281.0,0.497
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Relace,115.0,0.611
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Doubleword,217.0,0.283
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Featherless,110.0,1.89
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Baidu,152.0,1.056
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Perplexity,213.0,0.226
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Inworld,146.0,0.397
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Ionstream,137.0,0.297
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Venice,111.0,0.605
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,River,128.0,0.635
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,PrimeIntellect,213.0,0.211
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Inceptron,140.0,0.875
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Cloudflare,118.0,0.891
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Modal,92.0,0.861
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,InferenceNet,185.0,0.43
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,InferenceNet,186.0,0.348
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,DigitalOcean,177.0,0.562
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,CoreWeave,215.0,0.549
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Fireworks,180.0,0.741
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Alibaba,148.0,0.673
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Fireworks,145.5,0.421
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Friendli,278.0,0.406
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Confidential AI,76.0,1.419
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Crusoe,345.0,0.39
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Together,248.0,0.542
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Modal,330.5,0.379
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Together,216.0,0.193
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,BaseTen,202.0,0.572
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,BaseTen,159.0,0.852
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Fireworks,485.0,0.395
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Morph,396.0,0.184
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,InferenceNet,397.5,0.187
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,InferenceNet,445.0,0.218
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Wafer,383.0,0.164
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,BaseTen,583.0,0.5
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Chutes,78.0,0.653
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Particle AI,519.0,0.261
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261214,Inferact vLLM,766.0,0.23
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Wafer,104.0,0.35
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Ambient,45.0,0.514
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Cohere,120.0,0.501
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Pearl Research,178.0,0.622
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Particle AI,222.0,0.305
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,ModelRun,130.0,0.53
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Wafer,124.0,0.141
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Hyperbolic,139.0,1.257
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,InferenceNet,166.0,0.32
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,InferenceNet,163.0,0.242
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Fireworks,154.0,0.455
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,StepFun,160.0,0.825
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,StreamLake,53.0,1.528
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Cloudflare,93.0,0.75
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,DeepInfra,6.0,67.775
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Sail Research,1.0,224.397
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Sail Research,1.0,220.762
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Alibaba,148.0,0.57
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,DeepInfra,16.0,14.329
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Reka,170.0,0.422
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,PrimaLabs,123.0,0.786
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Doubleword,130.0,0.225
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,River,137.0,0.542
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Venice,152.0,0.671
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Relace,163.0,0.551
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,PrimeIntellect,232.0,0.282
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Anyscale,149.0,0.661
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Fireworks,149.0,0.42
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Fireworks,178.0,0.491
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Makora,148.0,0.225
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,SiliconFlow,43.0,1.53
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Inworld,169.0,0.39
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,DigitalOcean,189.0,0.481
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Together,216.0,0.371
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Crusoe,193.0,0.521
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Fireworks,21.0,10.156
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,BaseTen,251.0,0.347
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,BaseTen,234.0,0.239
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Modal,136.0,0.746
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Baidu,95.0,0.929
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Inceptron,133.0,0.297
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,CoreWeave,202.0,0.453
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Google,96.0,0.977
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Near AI,46.5,1.478
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Mistral,136.0,0.706
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Together,197.0,0.614
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Fireworks,249.0,0.482
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Parasail,195.0,0.607
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Together,200.0,0.489
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Fireworks,30.0,5.423
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Modal,375.5,0.319
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Crusoe,324.0,0.608
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Particle AI,454.0,0.287
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Together,212.0,0.287
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,BaseTen,628.0,0.288
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20261017,Fireworks,637.0,0.454
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Wafer,95.0,0.234
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Alibaba,86.0,0.67
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,InferenceNet,140.0,0.344
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,InferenceNet,146.0,0.233
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,DeepInfra,81.0,1.127
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,River,137.0,0.662
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Reka,139.0,0.508
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,CoreWeave,211.0,0.424
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,DeepInfra,136.0,0.402
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Relace,193.0,0.329
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Fireworks,74.0,0.552
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Wafer,91.0,0.164
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Cohere,151.0,0.46
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,DigitalOcean,164.0,0.596
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,DeepInfra,138.0,0.397
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Crusoe,235.0,0.379
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Fireworks,177.0,0.371
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Google,111.5,0.673
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,BaseTen,214.0,0.25
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Together,325.0,0.219
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,SiliconFlow,40.0,1.361
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Modal,185.0,0.369
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,BaseTen,187.0,0.237
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Parasail,156.0,0.558
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Fireworks,62.0,0.443
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Together,341.0,0.227
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Parasail,170.0,0.313
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Fireworks,132.0,0.341
+2026-12-27 15:50:32,deepseek/deepseek-v4.1-flash-20260910,Crusoe,147.0,0.517
+2026-12-27 15:50:32,tencent/hy4.1-flash-20261224,Tencent,61.0,2.885
+2026-12-27 15:50:32,tencent/hy4.1-flash-20261224,DeepInfra,55.0,1.204
+2026-12-27 15:50:32,tencent/hy4.1-flash-20261224,Featherless,61.0,1.143
+2026-12-27 15:50:32,tencent/hy4.1-flash-20261224,Chutes,52.0,5.168
+2026-12-27 15:50:32,openai/gpt-6-luna-20260922,OpenAI,13.0,18.19
+2026-12-27 15:50:32,openai/gpt-6-luna-20260922,Google,69.0,2.45
+2026-12-27 15:50:32,openai/gpt-6-luna-20260922,Amazon Bedrock,34.0,6.321
+2026-12-27 15:50:32,openai/gpt-6-luna-20260922,OpenAI,65.0,3.254
+2026-12-27 15:50:32,openai/gpt-6-luna-20260922,Azure,31.0,8.569
+2026-12-27 15:50:32,openai/gpt-6-luna-20260922,OpenAI,160.0,0.89
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Fireworks,58.0,0.706
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Wafer,137.0,0.267
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Pareto Inference,72.0,1.042
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Wafer,146.0,0.25
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Pearl Research,102.0,0.64
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Cohere,119.0,0.638
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Fireworks,93.0,0.782
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Fireworks,69.0,0.429
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,KT,111.0,0.762
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Near AI,42.0,1.339
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,DigitalOcean,125.0,0.897
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,StreamLake,63.0,1.197
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Doubleword,155.0,0.332
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,OpenInference,154.0,0.901
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,SiliconFlow,45.0,1.496
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,DekaLLM,143.5,1.209
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Particle AI,144.0,0.354
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Fireworks,151.0,0.279
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,CoreWeave,193.0,0.551
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Hyperbolic,106.0,0.746
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,River,83.0,0.712
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Crusoe,109.0,0.691
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Inworld,163.0,0.426
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,InferenceNet,106.0,0.233
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,InferenceNet,118.0,0.319
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Ionstream,155.0,0.352
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Makora,55.0,1.037
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,ModelRun,139.0,0.376
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Baidu,40.0,1.862
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Mistral,133.0,1.008
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Modal,137.0,0.418
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Fireworks,118.0,0.756
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Friendli,171.0,0.136
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Together,162.0,0.446
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Parasail,100.0,0.511
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,DeepInfra,104.0,0.615
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Z.AI,48.0,1.402
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Inceptron,111.0,0.403
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Sail Research,16.0,1.149
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Sail Research,92.0,0.904
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Together,181.0,0.524
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Parasail,234.0,0.564
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,BaseTen,195.0,0.316
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Fireworks,119.0,0.757
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Reka,256.0,0.385
+2026-12-27 15:50:32,z-ai/glm-5.3-flash-20260826,Particle AI,353.0,0.216
+2026-12-27 15:50:32,meta/muse-ember-1.1-20261208,Azure,239.0,2.158
+2026-12-27 15:50:32,meta/muse-ember-1.1-20261208,Meta,194.0,1.776
+2026-12-27 15:50:32,meta/muse-ember-1.1-20261208,Google,306.0,1.479
+2026-12-27 15:50:32,anthropic/claude-opus-5.5-20260921,Amazon Bedrock,91.0,2.622
+2026-12-27 15:50:32,anthropic/claude-opus-5.5-20260921,Azure,104.0,2.193
+2026-12-27 15:50:32,anthropic/claude-opus-5.5-20260921,Google,90.0,2.827
+2026-12-27 15:50:32,anthropic/claude-opus-5.5-20260921,Claude Platform on AWS,85.0,3.048
+2026-12-27 15:50:32,anthropic/claude-opus-5.5-20260921,Anthropic,88.0,2.271
+2026-12-27 15:50:32,anthropic/claude-opus-5.5-20260921,Anthropic,205.0,1.105
