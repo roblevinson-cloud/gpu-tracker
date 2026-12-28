@@ -1,5 +1,5 @@
 # Token Price Tracker — Summary
-_Last updated: 2026-12-27 22:14 UTC · latest snapshot: 2026-12-27 22:14:41 · 483 snapshots since 2026-07-21_
+_Last updated: 2026-12-28 06:25 UTC · latest snapshot: 2026-12-28 06:25:49 · 484 snapshots since 2026-07-21_
 
 ## Latest market cost per model (cheapest-3 avg, blended 3:1)
 
@@ -16,9 +16,9 @@ _Last updated: 2026-12-27 22:14 UTC · latest snapshot: 2026-12-27 22:14:41 · 4
 | moonshotai/kimi-k3 | open | $3.24 | Wafer ($2.96) | 28 |
 | openai/gpt-5.5 | closed | $9.38 | OpenAI ($5.62) | 4 |
 | openai/gpt-5.6-sol | closed | $9.38 | OpenAI ($5.62) | 5 |
-| z-ai/glm-5.2 | open | $0.81 | DeepInfra ($0.70) | 22 |
+| z-ai/glm-5.2 | open | $0.84 | DeepInfra ($0.70) | 21 |
 
-**Closed/open price multiple right now: 5.6x** (closed median $10.00 vs open $1.77)
+**Closed/open price multiple right now: 5.7x** (closed median $10.00 vs open $1.75)
 
 ## Regional comparison (open models, same model+quant only)
 
@@ -26,7 +26,7 @@ _Last updated: 2026-12-27 22:14 UTC · latest snapshot: 2026-12-27 22:14:41 · 4
 |---|---|---|---|
 | UNKNOWN | 27 | 0.94 | $2.15 |
 | CN | 12 | 1.00 | $1.75 |
-| US | 35 | 1.04 | $2.15 |
+| US | 34 | 1.03 | $2.15 |
 
 _Caveat: this measures offer **price**, not underlying cost; regional gaps can reflect margin strategy, subsidies, or capacity, not just electricity and hardware costs._
 
