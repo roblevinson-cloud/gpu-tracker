@@ -1,5 +1,5 @@
 # Token Price Tracker — Summary
-_Last updated: 2027-01-02 06:06 UTC · latest snapshot: 2027-01-02 06:05:54 · 495 snapshots since 2026-07-21_
+_Last updated: 2027-01-02 13:39 UTC · latest snapshot: 2027-01-02 13:39:25 · 496 snapshots since 2026-07-21_
 
 ## Latest market cost per model (cheapest-3 avg, blended 3:1)
 
@@ -9,7 +9,7 @@ _Last updated: 2027-01-02 06:06 UTC · latest snapshot: 2027-01-02 06:05:54 · 4
 | anthropic/claude-opus-4.8 | closed | $10.00 | Claude Platform on AWS ($10.00) | 5 |
 | anthropic/claude-sonnet-4.6 | closed | $6.00 | Claude Platform on AWS ($6.00) | 5 |
 | deepseek/deepseek-v4-flash | open | $0.09 | Cohere ($0.09) | 9 |
-| deepseek/deepseek-v4-pro | open | $0.98 | Baidu ($0.53) | 9 |
+| deepseek/deepseek-v4-pro | open | $0.72 | StreamLake ($0.52) | 10 |
 | minimax/minimax-m3 | open | $0.43 | DeepInfra ($0.39) | 6 |
 | moonshotai/kimi-k2.5 | open | $1.13 | SiliconFlow ($1.00) | 3 |
 | moonshotai/kimi-k2.6 | open | $1.15 | DigitalOcean ($1.03) | 11 |
@@ -24,9 +24,9 @@ _Last updated: 2027-01-02 06:06 UTC · latest snapshot: 2027-01-02 06:05:54 · 4
 
 | Region | Offers | Rel. price (1.0=parity) | Median $/M |
 |---|---|---|---|
-| UNKNOWN | 28 | 0.90 | $1.89 |
+| UNKNOWN | 29 | 0.86 | $1.62 |
 | CN | 12 | 1.00 | $1.75 |
-| US | 33 | 1.04 | $2.15 |
+| US | 33 | 1.06 | $2.15 |
 
 _Caveat: this measures offer **price**, not underlying cost; regional gaps can reflect margin strategy, subsidies, or capacity, not just electricity and hardware costs._
 
